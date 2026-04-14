@@ -6,7 +6,7 @@ const app = express();
 const db = mysql.createConnection({
   host: "mysql-3fd1493-jessielbongcales22-af4e.e.aivencloud.com",
   user: "avnadmin",
-  password: "<redacted>",
+  password: "AVNS_4AUgpMtGwcreaKls0O1",
   database: "defaultdb",
   port: "10828"
 });
